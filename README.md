@@ -1,8 +1,8 @@
-<h1 align="center">Hi <img src="https://raw.githubusercontent.com/bignutty/fluent-emoji/main/animated-static/1f44b.png" width="28" height="28" alt=" waving hand" />, I'm Brian Dicky</h1>
+<h1 align="center">Hi <img src="https://raw.githubusercontent.com/bignutty/fluent-emoji/main/animated-static/1f44b.png" width="28" height="28" alt="waving hand" />, I'm Brian Dicky</h1>
 
 <p align="center">
   <a href="https://readme-typing-svg.demolab.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=60A5FA&center=true&vCenter=true&width=600&lines=Informatics+Student;Fullstack+Web+Developer;Learning+by+Building" alt="Typing introduction" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=60A5FA&center=true&vCenter=true&width=640&lines=Informatics+Student+at+UPN+Veteran+Jatim;Fullstack+%26+AI+Systems+Developer;Web+%2B+Mobile+%2B+RAG+Engineering" alt="Typing introduction" />
   </a>
 </p>
 
@@ -12,13 +12,13 @@
   <tr>
     <td width="70%" valign="top">
       <div align="justify">
-        <b>Hello there!</b> I'm <b>Brian Dicky</b>, an Informatics undergraduate at <b>UPN "Veteran" Jawa Timur</b> with a strong interest in fullstack web development and practical software engineering.
+        <b>Hello there!</b> I'm <b>Brian Dicky</b>, an Informatics undergraduate at <b>UPN "Veteran" Jawa Timur</b> focused on building production-minded fullstack web applications, mobile apps, and grounded AI systems.
         <br><br>
-        My current projects focus on <b>Laravel, PHP, React, TypeScript, Tailwind CSS, and relational databases</b>. I build fullstack web applications, REST APIs, and practical tools, and I have also been exploring AI integrations with Google Gemini.
+        My recent work spans <b>Next.js, React, TypeScript, FastAPI, Python, Laravel, PHP, and Flutter/Dart</b> — backed by <b>PostgreSQL (pgvector), Redis, MySQL, and Docker</b>. Lately, I've been engineering <b>PasalAI</b>, a grounded regulation &amp; document intelligence platform using Hybrid RAG (vector + Indonesian FTS + cross-encoder reranking) with verified citations.
       </div>
     </td>
     <td width="30%" align="center" valign="middle">
-      <img src="https://media.giphy.com/media/3qxTSLJX04btMtKlse/giphy.gif" width="280" alt="Homer Simpson relaxing GIF" />
+      <img src="https://media.giphy.com/media/3qxTSLJX04btMtKlse/giphy.gif" width="260" alt="Homer Simpson relaxing GIF" />
     </td>
   </tr>
 </table>
@@ -27,12 +27,12 @@
 
 ---
 
-### <img src="https://raw.githubusercontent.com/bignutty/fluent-emoji/main/animated-static/1f9d1.png" width="24" height="24" alt="" /> About Me
+### <img src="https://raw.githubusercontent.com/bignutty/fluent-emoji/main/animated-static/1f9d1.png" width="24" height="24" alt="" /> About Me & Featured Projects
 
 - 🎓 Informatics undergraduate at <b>UPN "Veteran" Jawa Timur</b>
-- 🚀 Building practical web apps and backend systems
-- 🧩 Interested in fullstack web development, clean architecture, and software engineering
-- 📚 Continuously learning modern web technologies and product-focused development
+- 🧠 Building **PasalAI** — Regulation & Document Intelligence SaaS (Next.js 15, FastAPI, PostgreSQL + `pgvector`, Redis/ARQ, MinIO, Hybrid RAG)
+- 📱 Developing cross-platform mobile apps with **Flutter & Dart** (**LIKA**, **TEMPATIN-MOBILE**)
+- 🌐 Engineering web platforms & REST APIs with **Laravel, React, TypeScript, and Tailwind CSS** (**TEMPATIN**, **PIXELPLAY**, **PUSATKOS**, **Jagain-AI**)
 
 ---
 
@@ -51,48 +51,59 @@
     <tr>
       <td align="center"><b>Languages</b></td>
       <td align="center">
+        <img height="30" alt="TypeScript" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" />
+        <img height="30" alt="JavaScript" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" />
+        <img height="30" alt="Python" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" />
+        <img height="30" alt="PHP" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" />
+        <img height="30" alt="Dart" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" />
+        <img height="30" alt="Java" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" />
         <img height="30" alt="HTML5" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" />
         <img height="30" alt="CSS3" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" />
-        <img height="30" alt="JavaScript" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" />
-        <img height="30" alt="TypeScript" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" />
-        <img height="30" alt="PHP" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" />
       </td>
     </tr>
     <tr>
-      <td align="center"><b>Frameworks & UI</b></td>
+      <td align="center"><b>Frameworks &amp; Mobile</b></td>
       <td align="center">
-        <img height="30" alt="Laravel" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" />
+        <img height="30" alt="Next.js" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" />
         <img height="30" alt="React" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" />
+        <img height="30" alt="FastAPI" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" />
+        <img height="30" alt="Laravel" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/laravel/laravel-original.svg" />
         <img height="30" alt="Inertia.js" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/inertiajs/inertiajs-original.svg" />
+        <img height="30" alt="Flutter" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" />
         <img height="30" alt="Tailwind CSS" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-original.svg" />
         <img height="30" alt="Bootstrap" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" />
         <img height="30" alt="Vite" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitejs/vitejs-original.svg" />
       </td>
     </tr>
     <tr>
-      <td align="center"><b>Databases</b></td>
+      <td align="center"><b>Databases &amp; Cache</b></td>
       <td align="center">
+        <img height="30" alt="PostgreSQL" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" />
+        <img height="30" alt="Redis" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" />
         <img height="30" alt="MySQL" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" />
         <img height="30" alt="SQLite" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" />
       </td>
     </tr>
     <tr>
-      <td align="center"><b>AI & Payments</b></td>
+      <td align="center"><b>AI &amp; Integrations</b></td>
       <td align="center">
         <img height="30" alt="Google Gemini" src="https://img.shields.io/badge/Google%20Gemini-4285F4?style=flat&logo=googlegemini&logoColor=white" />
+        <img height="30" alt="Hybrid RAG" src="https://img.shields.io/badge/Hybrid%20RAG-pgvector%20%2B%20FTS-0F766E?style=flat" />
         <img height="30" alt="Midtrans" src="https://img.shields.io/badge/Midtrans-003B5C?style=flat&logoColor=white" />
       </td>
     </tr>
     <tr>
-      <td align="center"><b>Testing</b></td>
+      <td align="center"><b>Testing &amp; Quality</b></td>
       <td align="center">
+        <img height="30" alt="Pytest" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytest/pytest-original.svg" />
         <img height="30" alt="Pest PHP" src="https://img.shields.io/badge/Pest-PHP-9333EA?style=flat" />
         <img height="30" alt="PHPUnit" src="https://img.shields.io/badge/PHPUnit-366488?style=flat" />
       </td>
     </tr>
     <tr>
-      <td align="center"><b>Tools</b></td>
+      <td align="center"><b>Tools &amp; DevOps</b></td>
       <td align="center">
+        <img height="30" alt="Docker" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" />
         <img height="30" alt="Git" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
         <img height="30" alt="GitHub" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" />
         <img height="30" alt="VS Code" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" />
@@ -100,8 +111,6 @@
     </tr>
   </tbody>
 </table>
-
-<p align="center"><i>Additional project experience: Java, C++/Qt, and vanilla JavaScript.</i></p>
 </details>
 
 ---
@@ -111,8 +120,11 @@
 <br>
 <p align="center">
   <a href="https://github.com/briandicky09">
-    <img height="180" src="https://github-readme-stats.vercel.app/api?username=briandicky09&show_icons=true&hide_border=true&theme=dark&title_color=60A5FA&icon_color=60A5FA&text_color=F3F4F6" alt="Brian Dicky's GitHub statistics" />
+    <img src="./profile/github-analytics.svg" alt="Brian Dicky's GitHub Analytics" />
   </a>
+</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/briandicky09/briandicky09/output/github-contribution-grid-snake.svg" alt="Contribution snake animation" />
 </p>
 </details>
 
