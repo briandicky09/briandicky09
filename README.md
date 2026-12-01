@@ -2,7 +2,7 @@
 
 <p align="center">
   <a href="https://readme-typing-svg.demolab.com">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=60A5FA&center=true&vCenter=true&width=640&lines=Informatics+Student+at+UPN+Veteran+Jatim;Fullstack+%26+AI+Systems+Developer;Web+%2B+Mobile+%2B+RAG+Engineering" alt="Typing introduction" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=60A5FA&center=true&vCenter=true&width=640&lines=Software+Engineer;Web+%2B+Mobile+%2B+AI+Engineering;Informatics+Student+at+UPN+Veteran+Jatim" alt="Typing introduction" />
   </a>
 </p>
 
@@ -12,7 +12,7 @@
   <tr>
     <td width="70%" valign="top">
       <div align="justify">
-        <b>Hello there!</b> I'm <b>Brian Dicky</b>, an Informatics undergraduate at <b>UPN "Veteran" Jawa Timur</b> focused on building production-minded fullstack web applications, mobile apps, and grounded AI systems.
+        <b>Hello there!</b> I'm <b>Brian Dicky</b>, a <b>Software Engineer</b> and Informatics undergraduate at <b>UPN "Veteran" Jawa Timur</b> focused on designing and building reliable web applications, cross-platform mobile apps, and grounded AI systems.
         <br><br>
         My recent work spans <b>Next.js, React, TypeScript, FastAPI, Python, Laravel, PHP, and Flutter/Dart</b> — backed by <b>PostgreSQL (pgvector), Redis, MySQL, and Docker</b>. Lately, I've been engineering <b>PasalAI</b>, a grounded regulation &amp; document intelligence platform using Hybrid RAG (vector + Indonesian FTS + cross-encoder reranking) with verified citations.
       </div>
@@ -29,10 +29,10 @@
 
 ### <img src="https://raw.githubusercontent.com/bignutty/fluent-emoji/main/animated-static/1f9d1.png" width="24" height="24" alt="" /> About Me & Featured Projects
 
-- 🎓 Informatics undergraduate at <b>UPN "Veteran" Jawa Timur</b>
-- 🧠 Building **PasalAI** — Regulation & Document Intelligence SaaS (Next.js 15, FastAPI, PostgreSQL + `pgvector`, Redis/ARQ, MinIO, Hybrid RAG)
-- 📱 Developing cross-platform mobile apps with **Flutter & Dart** (**LIKA**, **TEMPATIN-MOBILE**)
-- 🌐 Engineering web platforms & REST APIs with **Laravel, React, TypeScript, and Tailwind CSS** (**TEMPATIN**, **PIXELPLAY**, **PUSATKOS**, **Jagain-AI**)
+- 🎓 Informatics undergraduate at <b>UPN "Veteran" Jawa Timur</b> · <b>Software Engineer</b>
+- 🧠 Engineering **PasalAI** — Regulation & Document Intelligence SaaS (Next.js 15, FastAPI, PostgreSQL + `pgvector`, Redis/ARQ, MinIO, Hybrid RAG)
+- 📱 Developing cross-platform mobile software with **Flutter & Dart** (**LIKA**, **TEMPATIN-MOBILE**)
+- 🌐 Building scalable web systems & APIs with **Laravel, React, TypeScript, and Tailwind CSS** (**TEMPATIN**, **PIXELPLAY**, **PUSATKOS**, **Jagain-AI**)
 
 ---
 
