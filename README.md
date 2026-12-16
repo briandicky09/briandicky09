@@ -77,47 +77,51 @@
       </td>
     </tr>
     <tr>
-      <td align="center"><b>Databases &amp; Cache</b></td>
+      <td align="center"><b>Databases &amp; Storage</b></td>
       <td align="center">
-        <img height="30" alt="PostgreSQL" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" />
-        <img height="30" alt="Redis" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" />
-        <img height="30" alt="MySQL" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" />
-        <img height="30" alt="SQLite" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" />
-        <img height="30" alt="Supabase" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" />
+        <img height="30" alt="PostgreSQL" title="PostgreSQL (pgvector)" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" />
+        <img height="30" alt="Redis" title="Redis" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" />
+        <img height="30" alt="MySQL" title="MySQL" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" />
+        <img height="30" alt="SQLite" title="SQLite" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" />
+        <img height="30" alt="Supabase" title="Supabase" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" />
+        <img height="30" alt="MinIO" title="MinIO" src="https://cdn.simpleicons.org/minio/C72E49" />
+        <img height="30" alt="SQLAlchemy" title="SQLAlchemy" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlalchemy/sqlalchemy-original.svg" />
       </td>
     </tr>
     <tr>
       <td align="center"><b>AI &amp; Integrations</b></td>
       <td align="center">
-        <img height="30" alt="Google Gemini" src="https://img.shields.io/badge/Google%20Gemini-4285F4?style=flat&logo=googlegemini&logoColor=white" />
-        <img height="30" alt="Hybrid RAG" src="https://img.shields.io/badge/Hybrid%20RAG-pgvector%20%2B%20FTS-0F766E?style=flat" />
-        <img height="30" alt="PyTorch CLIP/SigLIP" src="https://img.shields.io/badge/PyTorch-CLIP%20%2F%20SigLIP-EE4C2C?style=flat&logo=pytorch&logoColor=white" />
-        <img height="30" alt="Midtrans" src="https://img.shields.io/badge/Midtrans-003B5C?style=flat&logoColor=white" />
-        <img height="30" alt="Google OAuth 2.0" src="https://img.shields.io/badge/Google%20OAuth%202.0-EA4335?style=flat&logo=google&logoColor=white" />
-        <img height="30" alt="OpenStreetMap & Leaflet" src="https://img.shields.io/badge/OpenStreetMap-Leaflet-199900?style=flat&logo=leaflet&logoColor=white" />
+        <img height="30" alt="Google Gemini" title="Google Gemini" src="https://cdn.simpleicons.org/googlegemini/4285F4" />
+        <img height="30" alt="PyTorch" title="PyTorch" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" />
+        <img height="30" alt="Hugging Face" title="Hugging Face" src="https://cdn.simpleicons.org/huggingface/FFD21E" />
+        <img height="30" alt="scikit-learn" title="scikit-learn" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" />
+        <img height="30" alt="Google OAuth" title="Google OAuth 2.0" src="https://cdn.simpleicons.org/google/4285F4" />
+        <img height="30" alt="OpenStreetMap" title="OpenStreetMap" src="https://cdn.simpleicons.org/openstreetmap/7EBC6F" />
+        <img height="30" alt="Leaflet" title="Leaflet" src="https://cdn.simpleicons.org/leaflet/199900" />
       </td>
     </tr>
     <tr>
       <td align="center"><b>Testing &amp; Quality</b></td>
       <td align="center">
-        <img height="30" alt="Pytest" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytest/pytest-original.svg" />
-        <img height="30" alt="Pest PHP" src="https://img.shields.io/badge/Pest-PHP-9333EA?style=flat" />
-        <img height="30" alt="PHPUnit" src="https://img.shields.io/badge/PHPUnit-366488?style=flat" />
-        <img height="30" alt="Vitest" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitest/vitest-original.svg" />
-        <img height="30" alt="Playwright" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/playwright/playwright-original.svg" />
-        <img height="30" alt="Ruff" src="https://img.shields.io/badge/Ruff-D7FF64?style=flat&logo=ruff&logoColor=black" />
-        <img height="30" alt="Mypy" src="https://img.shields.io/badge/Mypy-strict-2A6DB2?style=flat" />
+        <img height="30" alt="Pytest" title="Pytest" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytest/pytest-original.svg" />
+        <img height="30" alt="Vitest" title="Vitest" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitest/vitest-original.svg" />
+        <img height="30" alt="Playwright" title="Playwright" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/playwright/playwright-original.svg" />
+        <img height="30" alt="Testing Library" title="Testing Library" src="https://cdn.simpleicons.org/testinglibrary/E33332" />
+        <img height="30" alt="Ruff" title="Ruff" src="https://cdn.simpleicons.org/ruff/D7FF64" />
+        <img height="30" alt="ESLint" title="ESLint" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/eslint/eslint-original.svg" />
       </td>
     </tr>
     <tr>
       <td align="center"><b>Tools &amp; Cloud</b></td>
       <td align="center">
-        <img height="30" alt="Docker" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" />
-        <img height="30" alt="Vercel" src="https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white" />
-        <img height="30" alt="GitHub Actions" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" />
-        <img height="30" alt="Git" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
-        <img height="30" alt="GitHub" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" />
-        <img height="30" alt="VS Code" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" />
+        <img height="30" alt="Docker" title="Docker" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" />
+        <img height="30" alt="Vercel" title="Vercel" src="https://cdn.simpleicons.org/vercel/000000/ffffff" />
+        <img height="30" alt="GitHub Actions" title="GitHub Actions" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" />
+        <img height="30" alt="Composer" title="Composer" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/composer/composer-original.svg" />
+        <img height="30" alt="Swagger" title="Swagger / OpenAPI" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swagger/swagger-original.svg" />
+        <img height="30" alt="Git" title="Git" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
+        <img height="30" alt="GitHub" title="GitHub" src="https://cdn.simpleicons.org/github/181717/ffffff" />
+        <img height="30" alt="VS Code" title="VS Code" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" />
       </td>
     </tr>
   </tbody>
