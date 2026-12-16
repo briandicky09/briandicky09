@@ -30,9 +30,9 @@
 ### <img src="https://raw.githubusercontent.com/bignutty/fluent-emoji/main/animated-static/1f9d1.png" width="24" height="24" alt="" /> About Me & Featured Projects
 
 - 🎓 Informatics undergraduate at <b>UPN "Veteran" Jawa Timur</b> · <b>Software Engineer</b>
-- 🧠 Engineering **PasalAI** — Regulation & Document Intelligence SaaS (Next.js 15, FastAPI, PostgreSQL + `pgvector`, Redis/ARQ, MinIO, Hybrid RAG)
-- 📱 Developing cross-platform mobile software with **Flutter & Dart** (**LIKA**, **TEMPATIN-MOBILE**)
-- 🌐 Building scalable web systems & APIs with **Laravel, React, TypeScript, and Tailwind CSS** (**TEMPATIN**, **PIXELPLAY**, **PUSATKOS**, **Jagain-AI**)
+- 🧠 Engineering [**PasalAI**](https://github.com/briandicky09/PasalAI) — Regulation & Document Intelligence SaaS (Next.js 15, FastAPI, PostgreSQL + `pgvector`, Redis/ARQ, MinIO, Hybrid RAG) · [Live Demo](https://pasalai.vercel.app)
+- 📱 Developing cross-platform mobile software with **Flutter & Dart** ([**LIKA**](https://github.com/briandicky09/LIKA), [**TEMPATIN-MOBILE**](https://github.com/briandicky09/TEMPATIN-MOBILE))
+- 🌐 Building scalable web systems, REST APIs & AI integrations with **Laravel, React, TypeScript, FastAPI, and Tailwind CSS** ([**Jagain-AI**](https://github.com/briandicky09/Jagain-AI), [**TEMPATIN**](https://github.com/briandicky09/TEMPATIN), [**PUSATKOS**](https://github.com/briandicky09/PUSATKOS), [**RAJASH**](https://github.com/briandicky09/RAJASH), [**PIXELPLAY**](https://github.com/briandicky09/PIXELPLAY))
 
 ---
 
@@ -57,6 +57,7 @@
         <img height="30" alt="PHP" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" />
         <img height="30" alt="Dart" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" />
         <img height="30" alt="Java" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" />
+        <img height="30" alt="C++" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" />
         <img height="30" alt="HTML5" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" />
         <img height="30" alt="CSS3" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" />
       </td>
@@ -82,6 +83,7 @@
         <img height="30" alt="Redis" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" />
         <img height="30" alt="MySQL" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" />
         <img height="30" alt="SQLite" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" />
+        <img height="30" alt="Supabase" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/supabase/supabase-original.svg" />
       </td>
     </tr>
     <tr>
@@ -89,7 +91,10 @@
       <td align="center">
         <img height="30" alt="Google Gemini" src="https://img.shields.io/badge/Google%20Gemini-4285F4?style=flat&logo=googlegemini&logoColor=white" />
         <img height="30" alt="Hybrid RAG" src="https://img.shields.io/badge/Hybrid%20RAG-pgvector%20%2B%20FTS-0F766E?style=flat" />
+        <img height="30" alt="PyTorch CLIP/SigLIP" src="https://img.shields.io/badge/PyTorch-CLIP%20%2F%20SigLIP-EE4C2C?style=flat&logo=pytorch&logoColor=white" />
         <img height="30" alt="Midtrans" src="https://img.shields.io/badge/Midtrans-003B5C?style=flat&logoColor=white" />
+        <img height="30" alt="Google OAuth 2.0" src="https://img.shields.io/badge/Google%20OAuth%202.0-EA4335?style=flat&logo=google&logoColor=white" />
+        <img height="30" alt="OpenStreetMap & Leaflet" src="https://img.shields.io/badge/OpenStreetMap-Leaflet-199900?style=flat&logo=leaflet&logoColor=white" />
       </td>
     </tr>
     <tr>
@@ -98,12 +103,18 @@
         <img height="30" alt="Pytest" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytest/pytest-original.svg" />
         <img height="30" alt="Pest PHP" src="https://img.shields.io/badge/Pest-PHP-9333EA?style=flat" />
         <img height="30" alt="PHPUnit" src="https://img.shields.io/badge/PHPUnit-366488?style=flat" />
+        <img height="30" alt="Vitest" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitest/vitest-original.svg" />
+        <img height="30" alt="Playwright" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/playwright/playwright-original.svg" />
+        <img height="30" alt="Ruff" src="https://img.shields.io/badge/Ruff-D7FF64?style=flat&logo=ruff&logoColor=black" />
+        <img height="30" alt="Mypy" src="https://img.shields.io/badge/Mypy-strict-2A6DB2?style=flat" />
       </td>
     </tr>
     <tr>
-      <td align="center"><b>Tools &amp; DevOps</b></td>
+      <td align="center"><b>Tools &amp; Cloud</b></td>
       <td align="center">
         <img height="30" alt="Docker" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" />
+        <img height="30" alt="Vercel" src="https://img.shields.io/badge/Vercel-000000?style=flat&logo=vercel&logoColor=white" />
+        <img height="30" alt="GitHub Actions" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" />
         <img height="30" alt="Git" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
         <img height="30" alt="GitHub" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" />
         <img height="30" alt="VS Code" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" />
@@ -134,4 +145,5 @@
   <h3><img src="https://raw.githubusercontent.com/bignutty/fluent-emoji/main/animated-static/1f91d.png" width="24" height="24" alt="" /> Connect With Me</h3>
   <a href="https://www.linkedin.com/in/briandicky/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/briandicky09" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="mailto:briandicky09@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </div>

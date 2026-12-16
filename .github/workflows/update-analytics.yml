@@ -18,23 +18,104 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           python - <<'PY'
-          import json, os, re, urllib.request
-          u = "briandicky09"
-          req = urllib.request.Request(
-              f"https://api.github.com/users/{u}",
-              headers={
-                  "Authorization": f"Bearer {os.environ['GH_TOKEN']}",
-                  "Accept": "application/vnd.github+json",
-              },
+          import json, os, urllib.request
+          from xml.sax.saxutils import escape
+
+          user_login = "briandicky09"
+          headers = {
+              "Authorization": f"Bearer {os.environ['GH_TOKEN']}",
+              "Accept": "application/vnd.github+json",
+              "User-Agent": "briandicky09-analytics-updater",
+          }
+
+          def get_json(url):
+              req = urllib.request.Request(url, headers=headers)
+              return json.load(urllib.request.urlopen(req))
+
+          user = get_json(f"https://api.github.com/users/{user_login}")
+          repos = get_json(f"https://api.github.com/users/{user_login}/repos?per_page=100")
+
+          public_repos = int(user.get("public_repos", 0))
+          followers = int(user.get("followers", 0))
+          owned_repos = sum(1 for r in repos if not r.get("fork"))
+          total_stars = sum(int(r.get("stargazers_count", 0)) for r in repos)
+
+          lang_bytes = {}
+          for r in repos:
+              if r.get("fork") or r.get("name") == user_login:
+                  continue
+              langs = get_json(r["languages_url"])
+              for k, v in langs.items():
+                  lang_bytes[k] = lang_bytes.get(k, 0) + int(v)
+
+          total_bytes = sum(lang_bytes.values()) or 1
+          palette = {
+              "TypeScript": "#3178c6",
+              "PHP": "#4F5D95",
+              "JavaScript": "#f1e05a",
+              "Blade": "#f7523f",
+              "Dart": "#00B4AB",
+              "Python": "#3572A5",
+              "CSS": "#563d7c",
+              "HTML": "#e34c26",
+              "Java": "#b07219",
+          }
+
+          ordered = sorted(lang_bytes.items(), key=lambda x: x[1], reverse=True)
+          top = ordered[:6]
+          other_bytes = sum(v for _, v in ordered[6:])
+          if other_bytes > 0:
+              top.append(("Other", other_bytes))
+
+          bar_x = 45
+          bar_w = 810
+          cur_x = bar_x
+          bars = []
+          for idx, (lang, b) in enumerate(top):
+              w = round(bar_w * (b / total_bytes), 1)
+              if idx == len(top) - 1:
+                  w = round(bar_x + bar_w - cur_x, 1)
+              color = palette.get(lang, "#8b949e")
+              bars.append(f'<rect x="{cur_x}" y="198" width="{w}" height="16" fill="{color}"/>')
+              cur_x = round(cur_x + w, 1)
+
+          legends = []
+          for idx, (lang, b) in enumerate(top):
+              pct = (b / total_bytes) * 100
+              col = idx % 4
+              row = idx // 4
+              lx = 45 + col * 205
+              ly = 242 + row * 26
+              color = palette.get(lang, "#8b949e")
+              legends.append(
+                  f'<circle cx="{lx + 5}" cy="{ly - 4}" r="5" fill="{color}"/>'
+                  f'<text x="{lx + 16}" y="{ly}" class="muted">{escape(lang)} {pct:.1f}%</text>'
+              )
+
+          svg = (
+              '<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300">'
+              '<defs><clipPath id="lang-bar"><rect x="45" y="198" width="810" height="16" rx="8"/></clipPath></defs>'
+              '<rect width="900" height="300" rx="12" fill="#0d1117" stroke="#30363d"/>'
+              '<style>text{font-family:Arial,sans-serif}.title{fill:#60a5fa;font-size:20px;font-weight:700}.label{fill:#8b949e;font-size:13px}.value{fill:#f0f6fc;font-size:24px;font-weight:700}.muted{fill:#c9d1d9;font-size:13px}</style>'
+              '<text x="45" y="42" class="title">Brian Dicky\'s GitHub Analytics</text>'
+              '<line x1="45" y1="58" x2="855" y2="58" stroke="#30363d"/>'
+              '<text x="45" y="96" class="label">Public Repos</text>'
+              f'<text x="45" y="128" class="value">{public_repos}</text>'
+              '<text x="255" y="96" class="label">Original Repos</text>'
+              f'<text x="255" y="128" class="value">{owned_repos}</text>'
+              '<text x="465" y="96" class="label">Followers</text>'
+              f'<text x="465" y="128" class="value">{followers}</text>'
+              '<text x="675" y="96" class="label">Total Stars</text>'
+              f'<text x="675" y="128" class="value">{total_stars}</text>'
+              '<text x="45" y="180" class="label">Languages Across Owned Repositories (Live Byte Breakdown)</text>'
+              '<rect x="45" y="198" width="810" height="16" rx="8" fill="#21262d"/>'
+              f'<g clip-path="url(#lang-bar)">{"".join(bars)}</g>'
+              f'{"".join(legends)}'
+              '</svg>'
           )
-          data = json.load(urllib.request.urlopen(req))
-          repos = data.get("public_repos", 0)
-          followers = data.get("followers", 0)
-          p = "profile/github-analytics.svg"
-          s = open(p, encoding="utf-8").read()
-          s = re.sub(r'(<text x="45" y="130" class="value">).*?(</text>)', rf"\g<1>{repos}\g<2>", s)
-          s = re.sub(r'(<text x="255" y="130" class="value">).*?(</text>)', rf"\g<1>{followers}\g<2>", s)
-          open(p, "w", encoding="utf-8").write(s)
+
+          with open("profile/github-analytics.svg", "w", encoding="utf-8") as f:
+              f.write(svg)
           PY
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
