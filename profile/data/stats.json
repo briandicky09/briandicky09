@@ -7,7 +7,7 @@
     },
     {
       "year": 2026,
-      "count": 555
+      "count": 583
     }
   ],
   "oss": {
@@ -19,26 +19,26 @@
   },
   "wakatime": null,
   "latestRepo": {
-    "name": "RAJASH",
-    "url": "https://github.com/briandicky09/RAJASH",
-    "description": "Full-Stack SME Finance, Receivables & Reporting Platform built with React 18, Vite, and Laravel 13 REST API (Asah 2026 — Dicoding x GoTo Capstone).",
-    "pushedAt": "2026-12-17"
+    "name": "TEMPATIN-MOBILE",
+    "url": "https://github.com/briandicky09/TEMPATIN-MOBILE",
+    "description": "Dual-Mode Cross-Platform Flutter App for Boarding House Booking & Management — featuring Offline-First SQLite Demo Mode, Laravel Sanctum API, Midtrans Snap, and OpenStreetMap.",
+    "pushedAt": "2026-12-20"
   },
   "createdAt": "2025-09-01T01:47:20Z",
-  "followers": 29,
-  "following": 31,
+  "followers": 30,
+  "following": 32,
   "allTime": {
-    "contributions": 556,
-    "commits": 693,
-    "prs": 0,
+    "contributions": 584,
+    "commits": 708,
+    "prs": 10,
     "issues": 1,
     "reviews": 0,
     "restricted": 163
   },
   "recent": {
-    "contributions": 555,
-    "commits": 534,
-    "prs": 0,
+    "contributions": 583,
+    "commits": 549,
+    "prs": 10,
     "issues": 1,
     "reviews": 0,
     "restricted": 121,
@@ -1865,13 +1865,13 @@
       },
       {
         "date": "2026-12-20",
-        "contributionCount": 7,
+        "contributionCount": 35,
         "weekday": 0
       }
     ],
     "languageWeights": [
       {
-        "weight": 56,
+        "weight": 58,
         "edges": [
           {
             "size": 115732,
@@ -1882,7 +1882,7 @@
         ]
       },
       {
-        "weight": 53,
+        "weight": 55,
         "edges": [
           {
             "size": 1272478,
@@ -1973,6 +1973,35 @@
         "weight": 33,
         "edges": [
           {
+            "size": 1025688,
+            "node": {
+              "name": "Blade"
+            }
+          },
+          {
+            "size": 630007,
+            "node": {
+              "name": "PHP"
+            }
+          },
+          {
+            "size": 213742,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 15097,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 33,
+        "edges": [
+          {
             "size": 534310,
             "node": {
               "name": "Blade"
@@ -2014,35 +2043,6 @@
         "weight": 31,
         "edges": [
           {
-            "size": 1025688,
-            "node": {
-              "name": "Blade"
-            }
-          },
-          {
-            "size": 630007,
-            "node": {
-              "name": "PHP"
-            }
-          },
-          {
-            "size": 213742,
-            "node": {
-              "name": "CSS"
-            }
-          },
-          {
-            "size": 15097,
-            "node": {
-              "name": "JavaScript"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 31,
-        "edges": [
-          {
             "size": 585110,
             "node": {
               "name": "Blade"
@@ -2075,6 +2075,35 @@
         ]
       },
       {
+        "weight": 25,
+        "edges": [
+          {
+            "size": 514563,
+            "node": {
+              "name": "Blade"
+            }
+          },
+          {
+            "size": 397613,
+            "node": {
+              "name": "PHP"
+            }
+          },
+          {
+            "size": 124845,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 15049,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
         "weight": 23,
         "edges": [
           {
@@ -2099,35 +2128,6 @@
             "size": 4028,
             "node": {
               "name": "Blade"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 23,
-        "edges": [
-          {
-            "size": 514563,
-            "node": {
-              "name": "Blade"
-            }
-          },
-          {
-            "size": 397613,
-            "node": {
-              "name": "PHP"
-            }
-          },
-          {
-            "size": 124845,
-            "node": {
-              "name": "CSS"
-            }
-          },
-          {
-            "size": 15049,
-            "node": {
-              "name": "JavaScript"
             }
           }
         ]
@@ -2216,6 +2216,35 @@
             "size": 7342,
             "node": {
               "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 12,
+        "edges": [
+          {
+            "size": 1042992,
+            "node": {
+              "name": "Dart"
+            }
+          },
+          {
+            "size": 904,
+            "node": {
+              "name": "Swift"
+            }
+          },
+          {
+            "size": 261,
+            "node": {
+              "name": "Kotlin"
+            }
+          },
+          {
+            "size": 38,
+            "node": {
+              "name": "Objective-C"
             }
           }
         ]
@@ -2360,59 +2389,7 @@
         ]
       },
       {
-        "weight": 9,
-        "edges": [
-          {
-            "size": 59760,
-            "node": {
-              "name": "HTML"
-            }
-          },
-          {
-            "size": 2056,
-            "node": {
-              "name": "CSS"
-            }
-          },
-          {
-            "size": 321,
-            "node": {
-              "name": "JavaScript"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 9,
-        "edges": [
-          {
-            "size": 1042992,
-            "node": {
-              "name": "Dart"
-            }
-          },
-          {
-            "size": 904,
-            "node": {
-              "name": "Swift"
-            }
-          },
-          {
-            "size": 261,
-            "node": {
-              "name": "Kotlin"
-            }
-          },
-          {
-            "size": 38,
-            "node": {
-              "name": "Objective-C"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 8,
+        "weight": 10,
         "edges": [
           {
             "size": 65482,
@@ -2441,7 +2418,7 @@
         ]
       },
       {
-        "weight": 8,
+        "weight": 10,
         "edges": [
           {
             "size": 506281,
@@ -2471,6 +2448,29 @@
             "size": 38,
             "node": {
               "name": "Objective-C"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 9,
+        "edges": [
+          {
+            "size": 59760,
+            "node": {
+              "name": "HTML"
+            }
+          },
+          {
+            "size": 2056,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 321,
+            "node": {
+              "name": "JavaScript"
             }
           }
         ]
@@ -2524,8 +2524,8 @@
     ]
   },
   "repos": {
-    "total": 20,
-    "public": 20,
+    "total": 23,
+    "public": 23,
     "private": 0,
     "original": 16,
     "stars": 1,
@@ -3005,7 +3005,7 @@
       "description": "CPNS & Sekolah Kedinasan Exam Simulation Platform with Real-Time AI Question Generation powered by Google Gemini, React 19, TypeScript, KaTeX, and Zustand.",
       "language": "TypeScript",
       "stars": 0,
-      "pushedAt": "2026-12-16"
+      "pushedAt": "2026-12-20"
     },
     {
       "name": "sistem-pendataan",
@@ -3053,7 +3053,7 @@
       "stars": 1,
       "forks": 0,
       "language": "JavaScript",
-      "pushedAt": "2026-12-16T12:03:40Z"
+      "pushedAt": "2026-12-20T10:23:50Z"
     },
     "briandicky09/Jagain-AI": {
       "stars": 0,
@@ -3065,25 +3065,25 @@
       "stars": 0,
       "forks": 0,
       "language": "Blade",
-      "pushedAt": "2026-12-16T12:17:40Z"
+      "pushedAt": "2026-12-20T10:22:47Z"
     },
     "briandicky09/TEMPATIN": {
       "stars": 0,
       "forks": 1,
       "language": "Blade",
-      "pushedAt": "2026-12-16T12:10:19Z"
+      "pushedAt": "2026-12-20T10:22:56Z"
     },
     "briandicky09/TEMPATIN-MOBILE": {
       "stars": 0,
       "forks": 0,
       "language": "Dart",
-      "pushedAt": "2026-12-16T12:34:35Z"
+      "pushedAt": "2026-12-20T10:32:10Z"
     },
     "briandicky09/LIKA": {
       "stars": 0,
       "forks": 0,
       "language": "Dart",
-      "pushedAt": "2026-12-16T12:28:47Z"
+      "pushedAt": "2026-12-20T10:23:04Z"
     },
     "briandicky09/olara": {
       "stars": 0,
