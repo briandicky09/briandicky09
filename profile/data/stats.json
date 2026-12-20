@@ -7,7 +7,7 @@
     },
     {
       "year": 2026,
-      "count": 550
+      "count": 555
     }
   ],
   "oss": {
@@ -19,29 +19,29 @@
   },
   "wakatime": null,
   "latestRepo": {
-    "name": "PasalAI",
-    "url": "https://github.com/briandicky09/PasalAI",
-    "description": "Regulation & Document Intelligence SaaS with Grounded AI, Hybrid RAG (pgvector + Indonesian FTS), Bound PDF Citations, and Honest Abstention.",
-    "pushedAt": "2026-12-05"
+    "name": "RAJASH",
+    "url": "https://github.com/briandicky09/RAJASH",
+    "description": "Full-Stack SME Finance, Receivables & Reporting Platform built with React 18, Vite, and Laravel 13 REST API (Asah 2026 — Dicoding x GoTo Capstone).",
+    "pushedAt": "2026-12-17"
   },
   "createdAt": "2025-09-01T01:47:20Z",
   "followers": 29,
   "following": 31,
   "allTime": {
-    "contributions": 551,
-    "commits": 551,
+    "contributions": 556,
+    "commits": 693,
     "prs": 0,
-    "issues": 0,
+    "issues": 1,
     "reviews": 0,
-    "restricted": 0
+    "restricted": 163
   },
   "recent": {
-    "contributions": 550,
-    "commits": 550,
+    "contributions": 555,
+    "commits": 534,
     "prs": 0,
-    "issues": 0,
+    "issues": 1,
     "reviews": 0,
-    "restricted": 0,
+    "restricted": 121,
     "days": [
       {
         "date": "2025-12-21",
@@ -1865,11 +1865,663 @@
       },
       {
         "date": "2026-12-20",
-        "contributionCount": 2,
+        "contributionCount": 7,
         "weekday": 0
       }
     ],
-    "languageWeights": []
+    "languageWeights": [
+      {
+        "weight": 56,
+        "edges": [
+          {
+            "size": 115732,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 53,
+        "edges": [
+          {
+            "size": 1272478,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 1048925,
+            "node": {
+              "name": "Python"
+            }
+          },
+          {
+            "size": 688693,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 2114,
+            "node": {
+              "name": "Dockerfile"
+            }
+          },
+          {
+            "size": 1000,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 662,
+            "node": {
+              "name": "Shell"
+            }
+          },
+          {
+            "size": 597,
+            "node": {
+              "name": "Mako"
+            }
+          },
+          {
+            "size": 495,
+            "node": {
+              "name": "Makefile"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 34,
+        "edges": [
+          {
+            "size": 2177908,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 331691,
+            "node": {
+              "name": "PHP"
+            }
+          },
+          {
+            "size": 6614,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 2319,
+            "node": {
+              "name": "Blade"
+            }
+          },
+          {
+            "size": 121,
+            "node": {
+              "name": "Procfile"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 33,
+        "edges": [
+          {
+            "size": 534310,
+            "node": {
+              "name": "Blade"
+            }
+          },
+          {
+            "size": 284323,
+            "node": {
+              "name": "PHP"
+            }
+          },
+          {
+            "size": 155385,
+            "node": {
+              "name": "Python"
+            }
+          },
+          {
+            "size": 104941,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 17586,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 712,
+            "node": {
+              "name": "TypeScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 31,
+        "edges": [
+          {
+            "size": 1025688,
+            "node": {
+              "name": "Blade"
+            }
+          },
+          {
+            "size": 630007,
+            "node": {
+              "name": "PHP"
+            }
+          },
+          {
+            "size": 213742,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 15097,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 31,
+        "edges": [
+          {
+            "size": 585110,
+            "node": {
+              "name": "Blade"
+            }
+          },
+          {
+            "size": 243446,
+            "node": {
+              "name": "PHP"
+            }
+          },
+          {
+            "size": 66211,
+            "node": {
+              "name": "HTML"
+            }
+          },
+          {
+            "size": 32777,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 16836,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 23,
+        "edges": [
+          {
+            "size": 2115743,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 458763,
+            "node": {
+              "name": "PHP"
+            }
+          },
+          {
+            "size": 82326,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 4028,
+            "node": {
+              "name": "Blade"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 23,
+        "edges": [
+          {
+            "size": 514563,
+            "node": {
+              "name": "Blade"
+            }
+          },
+          {
+            "size": 397613,
+            "node": {
+              "name": "PHP"
+            }
+          },
+          {
+            "size": 124845,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 15049,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 17,
+        "edges": [
+          {
+            "size": 422856,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 228438,
+            "node": {
+              "name": "PHP"
+            }
+          },
+          {
+            "size": 72302,
+            "node": {
+              "name": "Blade"
+            }
+          },
+          {
+            "size": 63668,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 17930,
+            "node": {
+              "name": "Python"
+            }
+          },
+          {
+            "size": 2150,
+            "node": {
+              "name": "HTML"
+            }
+          },
+          {
+            "size": 264,
+            "node": {
+              "name": "Dockerfile"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 16,
+        "edges": [
+          {
+            "size": 164598,
+            "node": {
+              "name": "PHP"
+            }
+          },
+          {
+            "size": 88804,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 47622,
+            "node": {
+              "name": "HTML"
+            }
+          },
+          {
+            "size": 25056,
+            "node": {
+              "name": "Blade"
+            }
+          },
+          {
+            "size": 20797,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 7342,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 10,
+        "edges": [
+          {
+            "size": 506687,
+            "node": {
+              "name": "Python"
+            }
+          },
+          {
+            "size": 193630,
+            "node": {
+              "name": "HTML"
+            }
+          },
+          {
+            "size": 105571,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 52750,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 1698,
+            "node": {
+              "name": "CSS"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 10,
+        "edges": [
+          {
+            "size": 43654,
+            "node": {
+              "name": "Java"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 10,
+        "edges": [
+          {
+            "size": 65343,
+            "node": {
+              "name": "HTML"
+            }
+          },
+          {
+            "size": 19638,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 14100,
+            "node": {
+              "name": "CSS"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 10,
+        "edges": [
+          {
+            "size": 43996,
+            "node": {
+              "name": "PHP"
+            }
+          },
+          {
+            "size": 16301,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 4080,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 10,
+        "edges": [
+          {
+            "size": 2262817,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 609687,
+            "node": {
+              "name": "PHP"
+            }
+          },
+          {
+            "size": 155565,
+            "node": {
+              "name": "Python"
+            }
+          },
+          {
+            "size": 82706,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 19271,
+            "node": {
+              "name": "Blade"
+            }
+          },
+          {
+            "size": 1511,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 1509,
+            "node": {
+              "name": "Dockerfile"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 9,
+        "edges": [
+          {
+            "size": 59760,
+            "node": {
+              "name": "HTML"
+            }
+          },
+          {
+            "size": 2056,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 321,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 9,
+        "edges": [
+          {
+            "size": 1042992,
+            "node": {
+              "name": "Dart"
+            }
+          },
+          {
+            "size": 904,
+            "node": {
+              "name": "Swift"
+            }
+          },
+          {
+            "size": 261,
+            "node": {
+              "name": "Kotlin"
+            }
+          },
+          {
+            "size": 38,
+            "node": {
+              "name": "Objective-C"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 8,
+        "edges": [
+          {
+            "size": 65482,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 5246,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 1088,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 373,
+            "node": {
+              "name": "HTML"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 8,
+        "edges": [
+          {
+            "size": 506281,
+            "node": {
+              "name": "Dart"
+            }
+          },
+          {
+            "size": 5119,
+            "node": {
+              "name": "Python"
+            }
+          },
+          {
+            "size": 904,
+            "node": {
+              "name": "Swift"
+            }
+          },
+          {
+            "size": 122,
+            "node": {
+              "name": "Kotlin"
+            }
+          },
+          {
+            "size": 38,
+            "node": {
+              "name": "Objective-C"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 7,
+        "edges": [
+          {
+            "size": 78991,
+            "node": {
+              "name": "HTML"
+            }
+          },
+          {
+            "size": 58096,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 3166,
+            "node": {
+              "name": "CSS"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 5,
+        "edges": [
+          {
+            "size": 105654,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 3802,
+            "node": {
+              "name": "HTML"
+            }
+          },
+          {
+            "size": 2656,
+            "node": {
+              "name": "CSS"
+            }
+          }
+        ]
+      }
+    ]
   },
   "repos": {
     "total": 20,
@@ -1928,6 +2580,216 @@
             "size": 495,
             "node": {
               "name": "Makefile"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 2262817,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 609687,
+            "node": {
+              "name": "PHP"
+            }
+          },
+          {
+            "size": 155565,
+            "node": {
+              "name": "Python"
+            }
+          },
+          {
+            "size": 82706,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 19271,
+            "node": {
+              "name": "Blade"
+            }
+          },
+          {
+            "size": 1511,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 1509,
+            "node": {
+              "name": "Dockerfile"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 506281,
+            "node": {
+              "name": "Dart"
+            }
+          },
+          {
+            "size": 5119,
+            "node": {
+              "name": "Python"
+            }
+          },
+          {
+            "size": 904,
+            "node": {
+              "name": "Swift"
+            }
+          },
+          {
+            "size": 122,
+            "node": {
+              "name": "Kotlin"
+            }
+          },
+          {
+            "size": 38,
+            "node": {
+              "name": "Objective-C"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 1042992,
+            "node": {
+              "name": "Dart"
+            }
+          },
+          {
+            "size": 904,
+            "node": {
+              "name": "Swift"
+            }
+          },
+          {
+            "size": 261,
+            "node": {
+              "name": "Kotlin"
+            }
+          },
+          {
+            "size": 38,
+            "node": {
+              "name": "Objective-C"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 422856,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 228438,
+            "node": {
+              "name": "PHP"
+            }
+          },
+          {
+            "size": 72302,
+            "node": {
+              "name": "Blade"
+            }
+          },
+          {
+            "size": 63668,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 17930,
+            "node": {
+              "name": "Python"
+            }
+          },
+          {
+            "size": 2150,
+            "node": {
+              "name": "HTML"
+            }
+          },
+          {
+            "size": 264,
+            "node": {
+              "name": "Dockerfile"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 1025688,
+            "node": {
+              "name": "Blade"
+            }
+          },
+          {
+            "size": 630007,
+            "node": {
+              "name": "PHP"
+            }
+          },
+          {
+            "size": 213742,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 15097,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 105654,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 3802,
+            "node": {
+              "name": "HTML"
+            }
+          },
+          {
+            "size": 2656,
+            "node": {
+              "name": "CSS"
             }
           }
         ]
@@ -2035,231 +2897,21 @@
         "weight": 1,
         "edges": [
           {
-            "size": 1042992,
-            "node": {
-              "name": "Dart"
-            }
-          },
-          {
-            "size": 904,
-            "node": {
-              "name": "Swift"
-            }
-          },
-          {
-            "size": 261,
-            "node": {
-              "name": "Kotlin"
-            }
-          },
-          {
-            "size": 38,
-            "node": {
-              "name": "Objective-C"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 1,
-        "edges": [
-          {
-            "size": 1025688,
-            "node": {
-              "name": "Blade"
-            }
-          },
-          {
-            "size": 630007,
+            "size": 43996,
             "node": {
               "name": "PHP"
             }
           },
           {
-            "size": 213742,
+            "size": 16301,
             "node": {
               "name": "CSS"
             }
           },
           {
-            "size": 15097,
+            "size": 4080,
             "node": {
               "name": "JavaScript"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 1,
-        "edges": [
-          {
-            "size": 422856,
-            "node": {
-              "name": "JavaScript"
-            }
-          },
-          {
-            "size": 228438,
-            "node": {
-              "name": "PHP"
-            }
-          },
-          {
-            "size": 72302,
-            "node": {
-              "name": "Blade"
-            }
-          },
-          {
-            "size": 63668,
-            "node": {
-              "name": "CSS"
-            }
-          },
-          {
-            "size": 17930,
-            "node": {
-              "name": "Python"
-            }
-          },
-          {
-            "size": 2150,
-            "node": {
-              "name": "HTML"
-            }
-          },
-          {
-            "size": 264,
-            "node": {
-              "name": "Dockerfile"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 1,
-        "edges": [
-          {
-            "size": 506281,
-            "node": {
-              "name": "Dart"
-            }
-          },
-          {
-            "size": 5119,
-            "node": {
-              "name": "Python"
-            }
-          },
-          {
-            "size": 904,
-            "node": {
-              "name": "Swift"
-            }
-          },
-          {
-            "size": 122,
-            "node": {
-              "name": "Kotlin"
-            }
-          },
-          {
-            "size": 38,
-            "node": {
-              "name": "Objective-C"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 1,
-        "edges": [
-          {
-            "size": 2262817,
-            "node": {
-              "name": "TypeScript"
-            }
-          },
-          {
-            "size": 609687,
-            "node": {
-              "name": "PHP"
-            }
-          },
-          {
-            "size": 155565,
-            "node": {
-              "name": "Python"
-            }
-          },
-          {
-            "size": 82706,
-            "node": {
-              "name": "CSS"
-            }
-          },
-          {
-            "size": 19271,
-            "node": {
-              "name": "Blade"
-            }
-          },
-          {
-            "size": 1511,
-            "node": {
-              "name": "JavaScript"
-            }
-          },
-          {
-            "size": 1509,
-            "node": {
-              "name": "Dockerfile"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 1,
-        "edges": [
-          {
-            "size": 59760,
-            "node": {
-              "name": "HTML"
-            }
-          },
-          {
-            "size": 2056,
-            "node": {
-              "name": "CSS"
-            }
-          },
-          {
-            "size": 321,
-            "node": {
-              "name": "JavaScript"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 1,
-        "edges": [
-          {
-            "size": 78991,
-            "node": {
-              "name": "HTML"
-            }
-          },
-          {
-            "size": 58096,
-            "node": {
-              "name": "JavaScript"
-            }
-          },
-          {
-            "size": 3166,
-            "node": {
-              "name": "CSS"
             }
           }
         ]
@@ -2302,21 +2954,21 @@
         "weight": 1,
         "edges": [
           {
-            "size": 43996,
+            "size": 78991,
             "node": {
-              "name": "PHP"
+              "name": "HTML"
             }
           },
           {
-            "size": 16301,
-            "node": {
-              "name": "CSS"
-            }
-          },
-          {
-            "size": 4080,
+            "size": 58096,
             "node": {
               "name": "JavaScript"
+            }
+          },
+          {
+            "size": 3166,
+            "node": {
+              "name": "CSS"
             }
           }
         ]
@@ -2325,21 +2977,21 @@
         "weight": 1,
         "edges": [
           {
-            "size": 105654,
-            "node": {
-              "name": "JavaScript"
-            }
-          },
-          {
-            "size": 3802,
+            "size": 59760,
             "node": {
               "name": "HTML"
             }
           },
           {
-            "size": 2656,
+            "size": 2056,
             "node": {
               "name": "CSS"
+            }
+          },
+          {
+            "size": 321,
+            "node": {
+              "name": "JavaScript"
             }
           }
         ]
@@ -2353,31 +3005,7 @@
       "description": "CPNS & Sekolah Kedinasan Exam Simulation Platform with Real-Time AI Question Generation powered by Google Gemini, React 19, TypeScript, KaTeX, and Zustand.",
       "language": "TypeScript",
       "stars": 0,
-      "pushedAt": "2026-12-04"
-    },
-    {
-      "name": "KOPINUSANTARA",
-      "url": "https://github.com/briandicky09/KOPINUSANTARA",
-      "description": null,
-      "language": "HTML",
-      "stars": 0,
-      "pushedAt": "2026-11-28"
-    },
-    {
-      "name": "pulsemanager",
-      "url": "https://github.com/briandicky09/pulsemanager",
-      "description": null,
-      "language": "HTML",
-      "stars": 0,
-      "pushedAt": "2026-11-28"
-    },
-    {
-      "name": "vehicle-tax",
-      "url": "https://github.com/briandicky09/vehicle-tax",
-      "description": null,
-      "language": "Java",
-      "stars": 0,
-      "pushedAt": "2026-11-14"
+      "pushedAt": "2026-12-16"
     },
     {
       "name": "sistem-pendataan",
@@ -2385,7 +3013,15 @@
       "description": null,
       "language": "HTML",
       "stars": 0,
-      "pushedAt": "2026-11-14"
+      "pushedAt": "2026-12-02"
+    },
+    {
+      "name": "KOPINUSANTARA",
+      "url": "https://github.com/briandicky09/KOPINUSANTARA",
+      "description": null,
+      "language": "HTML",
+      "stars": 0,
+      "pushedAt": "2026-12-02"
     },
     {
       "name": "RENTALATMUSIK",
@@ -2393,7 +3029,23 @@
       "description": null,
       "language": "PHP",
       "stars": 0,
-      "pushedAt": "2026-11-14"
+      "pushedAt": "2026-12-02"
+    },
+    {
+      "name": "kania-portfolio",
+      "url": "https://github.com/briandicky09/kania-portfolio",
+      "description": null,
+      "language": "JavaScript",
+      "stars": 0,
+      "pushedAt": "2026-12-02"
+    },
+    {
+      "name": "vehicle-tax",
+      "url": "https://github.com/briandicky09/vehicle-tax",
+      "description": null,
+      "language": "Java",
+      "stars": 0,
+      "pushedAt": "2026-12-01"
     }
   ],
   "projects": {
@@ -2401,55 +3053,55 @@
       "stars": 1,
       "forks": 0,
       "language": "JavaScript",
-      "pushedAt": "2026-12-05T05:08:25Z"
+      "pushedAt": "2026-12-16T12:03:40Z"
     },
     "briandicky09/Jagain-AI": {
       "stars": 0,
       "forks": 0,
       "language": "TypeScript",
-      "pushedAt": "2026-12-04T13:59:54Z"
+      "pushedAt": "2026-12-16T13:34:27Z"
     },
     "briandicky09/PUSATKOS": {
       "stars": 0,
       "forks": 0,
       "language": "Blade",
-      "pushedAt": "2026-12-04T14:03:38Z"
+      "pushedAt": "2026-12-16T12:17:40Z"
     },
     "briandicky09/TEMPATIN": {
       "stars": 0,
       "forks": 1,
       "language": "Blade",
-      "pushedAt": "2026-12-04T14:02:02Z"
+      "pushedAt": "2026-12-16T12:10:19Z"
     },
     "briandicky09/TEMPATIN-MOBILE": {
       "stars": 0,
       "forks": 0,
       "language": "Dart",
-      "pushedAt": "2026-12-04T14:02:57Z"
+      "pushedAt": "2026-12-16T12:34:35Z"
     },
     "briandicky09/LIKA": {
       "stars": 0,
       "forks": 0,
       "language": "Dart",
-      "pushedAt": "2026-12-04T14:00:37Z"
+      "pushedAt": "2026-12-16T12:28:47Z"
     },
     "briandicky09/olara": {
       "stars": 0,
       "forks": 0,
       "language": "Blade",
-      "pushedAt": "2026-09-28T00:31:19Z"
+      "pushedAt": "2026-12-16T12:41:46Z"
     },
     "briandicky09/RAJASH": {
       "stars": 0,
       "forks": 1,
       "language": "JavaScript",
-      "pushedAt": "2026-12-04T14:01:15Z"
+      "pushedAt": "2026-12-17T11:17:53Z"
     },
     "briandicky09/PIXELPLAY": {
       "stars": 0,
       "forks": 0,
       "language": "PHP",
-      "pushedAt": "2026-12-04T14:04:23Z"
+      "pushedAt": "2026-12-01T14:17:24Z"
     }
   },
   "posts": []
