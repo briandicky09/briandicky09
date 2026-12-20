@@ -1,0 +1,251 @@
+{
+  "name": "Brian Dicky Vanka Andaraneva",
+  "displayName": "Brian Dicky",
+  "handle": "briandicky09",
+  "headline": "Informatics Student | Software Developer",
+  "tagline": "Full-stack web apps, Flutter mobile software, backend APIs, and applied AI.",
+  "location": "Sidoarjo, East Java, Indonesia",
+  "summary": "Informatics undergraduate at UPN \"Veteran\" Jawa Timur building full-stack web platforms, cross-platform Flutter apps, backend APIs, and applied AI integrations with Laravel, React, Next.js, FastAPI, PostgreSQL, MySQL, Redis, and Docker.",
+  "availability": "Open to internships & collaboration",
+  "current": {
+    "role": "Informatics Student",
+    "company": "UPN \"Veteran\" Jawa Timur",
+    "since": "2024-08"
+  },
+  "experience_title": "Development Track",
+  "experience_metric": "repos",
+  "experience": [
+    {
+      "role": "Full-Stack Developer (Capstone)",
+      "company": "Asah 2026 — Dicoding x GoTo (Team A26-CS148)",
+      "start": "2026-01",
+      "end": null,
+      "highlights": [
+        "Built RAJASH SME finance & receivables platform",
+        "React 18 frontend + Laravel 13 REST API & FastAPI"
+      ]
+    },
+    {
+      "role": "Full-Stack Web & Backend Developer",
+      "company": "Independent Software Projects",
+      "start": "2025-09",
+      "end": null,
+      "highlights": [
+        "Built PasalAI (Next.js, FastAPI, pgvector, Redis)",
+        "Built Jagain-AI, PUSATKOS & TEMPATIN with Laravel"
+      ]
+    },
+    {
+      "role": "Mobile Application Developer (Flutter)",
+      "company": "Cross-Platform Mobile Projects",
+      "start": "2025-10",
+      "end": null,
+      "highlights": [
+        "Built TEMPATIN-MOBILE (SQLite + Laravel Sanctum)",
+        "Built LIKA offline-first agrotourism & SME app"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Informatics Undergraduate Student (S1 Informatika)",
+      "school": "UPN \"Veteran\" Jawa Timur",
+      "year": "Present"
+    },
+    {
+      "degree": "Asah 2026 Capstone — Full-Stack & Applied AI",
+      "school": "Dicoding Indonesia x GoTo",
+      "year": "2026"
+    }
+  ],
+  "certifications": [],
+  "focus_areas": [
+    {
+      "name": "Full-Stack Web Development",
+      "tags": "Laravel · React · Next.js"
+    },
+    {
+      "name": "Mobile Application Development",
+      "tags": "Flutter · Dart · Riverpod"
+    },
+    {
+      "name": "Backend Engineering & REST APIs",
+      "tags": "PHP · Python · FastAPI"
+    },
+    {
+      "name": "Database Engineering",
+      "tags": "PostgreSQL · MySQL · Redis"
+    },
+    {
+      "name": "Software Architecture & Testing",
+      "tags": "PHPUnit · Pest · Pytest"
+    },
+    {
+      "name": "Applied AI Integration",
+      "tags": "Hybrid RAG · Vision"
+    }
+  ],
+  "projects": [
+    {
+      "name": "PasalAI",
+      "description": "Regulation & document intelligence SaaS with Hybrid RAG and bound PDF citations.",
+      "stack": [
+        "Next.js",
+        "TypeScript",
+        "FastAPI",
+        "PostgreSQL",
+        "Redis",
+        "MinIO"
+      ],
+      "repo": "briandicky09/PasalAI",
+      "url": "https://pasalai.vercel.app"
+    },
+    {
+      "name": "Jagain-AI",
+      "description": "Geospatial wildfire reporting & coordination platform with multimodal FastAPI AI.",
+      "stack": [
+        "Laravel 13",
+        "React 19",
+        "TypeScript",
+        "FastAPI",
+        "PostgreSQL"
+      ],
+      "repo": "briandicky09/Jagain-AI",
+      "url": null
+    },
+    {
+      "name": "PUSATKOS",
+      "description": "Boarding house marketplace & property management with OAuth, Midtrans & PHPUnit.",
+      "stack": [
+        "Laravel 12",
+        "PHP",
+        "MySQL",
+        "PHPUnit",
+        "Midtrans"
+      ],
+      "repo": "briandicky09/PUSATKOS",
+      "url": null
+    },
+    {
+      "name": "TEMPATIN",
+      "description": "Full-stack boarding house discovery, booking, Midtrans checkout & PDF invoices.",
+      "stack": [
+        "Laravel 12",
+        "PHP",
+        "Blade",
+        "Bootstrap",
+        "MySQL"
+      ],
+      "repo": "briandicky09/TEMPATIN",
+      "url": null
+    },
+    {
+      "name": "TEMPATIN-MOBILE",
+      "description": "Dual-mode Flutter app with offline-first SQLite demo & live Laravel Sanctum API.",
+      "stack": [
+        "Flutter",
+        "Dart",
+        "Riverpod",
+        "SQLite",
+        "Laravel Sanctum"
+      ],
+      "repo": "briandicky09/TEMPATIN-MOBILE",
+      "url": null
+    },
+    {
+      "name": "LIKA",
+      "description": "Offline-first Flutter app for agrotourism, local markets & SMEs in Kota Batu.",
+      "stack": [
+        "Flutter",
+        "Dart",
+        "Riverpod",
+        "GoRouter",
+        "OpenStreetMap"
+      ],
+      "repo": "briandicky09/LIKA",
+      "url": null
+    },
+    {
+      "name": "OLARA",
+      "description": "Waste classification & circular economy platform with client-side TensorFlow.js.",
+      "stack": [
+        "Laravel 13",
+        "PHP",
+        "Tailwind CSS",
+        "TensorFlow.js"
+      ],
+      "repo": "briandicky09/olara",
+      "url": null
+    },
+    {
+      "name": "RAJASH",
+      "description": "SME finance, receivables & reporting platform (Asah 2026 Dicoding x GoTo Capstone).",
+      "stack": [
+        "React 18",
+        "Laravel 13",
+        "FastAPI",
+        "Bootstrap"
+      ],
+      "repo": "briandicky09/RAJASH",
+      "url": null
+    },
+    {
+      "name": "PIXELPLAY",
+      "description": "Multi-module PC & console digital game marketplace with React storefront & API.",
+      "stack": [
+        "Laravel 12",
+        "React 18",
+        "TypeScript",
+        "Tailwind CSS"
+      ],
+      "repo": "briandicky09/PIXELPLAY",
+      "url": null
+    }
+  ],
+  "skillicons": {
+    "dev": "php,laravel,js,ts,react,nextjs,flutter,dart,py,fastapi,tailwind,bootstrap,html,css",
+    "infra": "postgres,mysql,sqlite,redis,docker,vercel,githubactions",
+    "tools": "git,github,vscode,postman,figma,androidstudio,vite,npm"
+  },
+  "socials": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/briandicky09",
+      "icon": "github",
+      "handle": "@briandicky09"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/briandicky",
+      "icon": "linkedin",
+      "handle": "in/briandicky"
+    },
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/briandrneva",
+      "icon": "instagram",
+      "handle": "@briandrneva"
+    }
+  ],
+  "email": "briandicky09@gmail.com",
+  "website": null,
+  "blog": null,
+  "blog_posts": [],
+  "projects_auto": {
+    "enabled": true,
+    "limit": 6,
+    "exclude": [
+      "briandicky09"
+    ]
+  },
+  "now": "Building full-stack web platforms, Flutter mobile apps, and reliable backend APIs.",
+  "wakatime": null,
+  "linkedin": {
+    "experience": "https://www.linkedin.com/in/briandicky",
+    "certifications": "https://www.linkedin.com/in/briandicky"
+  },
+  "cv": null,
+  "oss": {
+    "exclude": []
+  }
+}
