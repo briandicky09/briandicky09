@@ -7,7 +7,7 @@
     },
     {
       "year": 2026,
-      "count": 651
+      "count": 654
     }
   ],
   "oss": {
@@ -25,19 +25,19 @@
     "pushedAt": "2026-12-21"
   },
   "createdAt": "2025-09-01T01:47:20Z",
-  "followers": 30,
-  "following": 32,
+  "followers": 31,
+  "following": 33,
   "allTime": {
-    "contributions": 652,
-    "commits": 739,
+    "contributions": 655,
+    "commits": 740,
     "prs": 33,
     "issues": 3,
     "reviews": 2,
     "restricted": 163
   },
   "recent": {
-    "contributions": 651,
-    "commits": 580,
+    "contributions": 654,
+    "commits": 581,
     "prs": 33,
     "issues": 3,
     "reviews": 2,
@@ -1870,7 +1870,7 @@
       },
       {
         "date": "2026-12-21",
-        "contributionCount": 41,
+        "contributionCount": 44,
         "weekday": 1
       }
     ],
@@ -2258,7 +2258,7 @@
         "weight": 14,
         "edges": [
           {
-            "size": 1042992,
+            "size": 1044157,
             "node": {
               "name": "Dart"
             }
@@ -2287,13 +2287,13 @@
         "weight": 14,
         "edges": [
           {
-            "size": 2262817,
+            "size": 2439838,
             "node": {
               "name": "TypeScript"
             }
           },
           {
-            "size": 609687,
+            "size": 611713,
             "node": {
               "name": "PHP"
             }
@@ -2305,7 +2305,7 @@
             }
           },
           {
-            "size": 82706,
+            "size": 91877,
             "node": {
               "name": "CSS"
             }
@@ -2357,7 +2357,7 @@
         "weight": 12,
         "edges": [
           {
-            "size": 506281,
+            "size": 507731,
             "node": {
               "name": "Dart"
             }
@@ -2530,13 +2530,13 @@
         "weight": 2,
         "edges": [
           {
-            "size": 9470432,
+            "size": 9486707,
             "node": {
               "name": "PHP"
             }
           },
           {
-            "size": 8185942,
+            "size": 8194136,
             "node": {
               "name": "JavaScript"
             }
@@ -2560,7 +2560,7 @@
             }
           },
           {
-            "size": 43747,
+            "size": 45014,
             "node": {
               "name": "Shell"
             }
@@ -2597,6 +2597,41 @@
             "size": 264761,
             "node": {
               "name": "Python"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 142854,
+            "node": {
+              "name": "Python"
+            }
+          },
+          {
+            "size": 41984,
+            "node": {
+              "name": "HLSL"
+            }
+          },
+          {
+            "size": 30439,
+            "node": {
+              "name": "C#"
+            }
+          },
+          {
+            "size": 14495,
+            "node": {
+              "name": "Shell"
+            }
+          },
+          {
+            "size": 8822,
+            "node": {
+              "name": "PowerShell"
             }
           }
         ]
@@ -2668,13 +2703,13 @@
         "weight": 1,
         "edges": [
           {
-            "size": 2262817,
+            "size": 2439838,
             "node": {
               "name": "TypeScript"
             }
           },
           {
-            "size": 609687,
+            "size": 611713,
             "node": {
               "name": "PHP"
             }
@@ -2686,7 +2721,7 @@
             }
           },
           {
-            "size": 82706,
+            "size": 91877,
             "node": {
               "name": "CSS"
             }
@@ -2715,7 +2750,7 @@
         "weight": 1,
         "edges": [
           {
-            "size": 506281,
+            "size": 507731,
             "node": {
               "name": "Dart"
             }
@@ -2750,7 +2785,7 @@
         "weight": 1,
         "edges": [
           {
-            "size": 1042992,
+            "size": 1044157,
             "node": {
               "name": "Dart"
             }
