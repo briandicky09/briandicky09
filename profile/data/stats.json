@@ -7,7 +7,7 @@
     },
     {
       "year": 2026,
-      "count": 818
+      "count": 819
     }
   ],
   "oss": {
@@ -28,26 +28,21 @@
   "followers": 31,
   "following": 33,
   "allTime": {
-    "contributions": 819,
-    "commits": 784,
+    "contributions": 820,
+    "commits": 785,
     "prs": 101,
     "issues": 3,
     "reviews": 28,
     "restricted": 168
   },
   "recent": {
-    "contributions": 818,
-    "commits": 625,
+    "contributions": 819,
+    "commits": 626,
     "prs": 101,
     "issues": 3,
     "reviews": 28,
     "restricted": 126,
     "days": [
-      {
-        "date": "2025-12-24",
-        "contributionCount": 0,
-        "weekday": 3
-      },
       {
         "date": "2025-12-25",
         "contributionCount": 0,
@@ -1865,13 +1860,18 @@
       },
       {
         "date": "2026-12-23",
-        "contributionCount": 157,
+        "contributionCount": 158,
         "weekday": 3
       },
       {
         "date": "2026-12-24",
         "contributionCount": 0,
         "weekday": 4
+      },
+      {
+        "date": "2026-12-25",
+        "contributionCount": 0,
+        "weekday": 5
       }
     ],
     "languageWeights": [
@@ -2293,6 +2293,35 @@
         "weight": 14,
         "edges": [
           {
+            "size": 73470,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 5246,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 1088,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 373,
+            "node": {
+              "name": "HTML"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 14,
+        "edges": [
+          {
             "size": 2439838,
             "node": {
               "name": "TypeScript"
@@ -2337,30 +2366,24 @@
         ]
       },
       {
-        "weight": 14,
+        "weight": 12,
         "edges": [
           {
-            "size": 73470,
+            "size": 65343,
             "node": {
-              "name": "TypeScript"
+              "name": "HTML"
             }
           },
           {
-            "size": 5246,
-            "node": {
-              "name": "CSS"
-            }
-          },
-          {
-            "size": 1088,
+            "size": 19638,
             "node": {
               "name": "JavaScript"
             }
           },
           {
-            "size": 373,
+            "size": 14100,
             "node": {
-              "name": "HTML"
+              "name": "CSS"
             }
           }
         ]
@@ -2384,29 +2407,6 @@
             "size": 4080,
             "node": {
               "name": "JavaScript"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 12,
-        "edges": [
-          {
-            "size": 65343,
-            "node": {
-              "name": "HTML"
-            }
-          },
-          {
-            "size": 19638,
-            "node": {
-              "name": "JavaScript"
-            }
-          },
-          {
-            "size": 14100,
-            "node": {
-              "name": "CSS"
             }
           }
         ]
@@ -2640,37 +2640,37 @@
         "weight": 2,
         "edges": [
           {
-            "size": 10060951,
+            "size": 10313607,
             "node": {
               "name": "PHP"
             }
           },
           {
-            "size": 8631575,
+            "size": 8820234,
             "node": {
               "name": "JavaScript"
             }
           },
           {
-            "size": 1317526,
+            "size": 1321792,
             "node": {
               "name": "TypeScript"
             }
           },
           {
-            "size": 313353,
+            "size": 313659,
             "node": {
               "name": "Twig"
             }
           },
           {
-            "size": 129198,
+            "size": 129999,
             "node": {
               "name": "SCSS"
             }
           },
           {
-            "size": 46188,
+            "size": 47237,
             "node": {
               "name": "Shell"
             }
@@ -2746,7 +2746,7 @@
         "weight": 1,
         "edges": [
           {
-            "size": 58202,
+            "size": 63046,
             "node": {
               "name": "Python"
             }
@@ -2757,7 +2757,7 @@
         "weight": 1,
         "edges": [
           {
-            "size": 387452,
+            "size": 396300,
             "node": {
               "name": "Python"
             }
@@ -2826,7 +2826,7 @@
         "weight": 1,
         "edges": [
           {
-            "size": 498583,
+            "size": 500034,
             "node": {
               "name": "TypeScript"
             }
@@ -2843,7 +2843,7 @@
         "weight": 1,
         "edges": [
           {
-            "size": 805326,
+            "size": 853665,
             "node": {
               "name": "Python"
             }
@@ -2872,7 +2872,7 @@
         "weight": 1,
         "edges": [
           {
-            "size": 1971826,
+            "size": 1973679,
             "node": {
               "name": "Python"
             }
@@ -2912,7 +2912,7 @@
         "weight": 1,
         "edges": [
           {
-            "size": 333050,
+            "size": 426489,
             "node": {
               "name": "TypeScript"
             }
@@ -2953,15 +2953,15 @@
         "weight": 1,
         "edges": [
           {
-            "size": 104616,
+            "size": 109106,
             "node": {
-              "name": "TypeScript"
+              "name": "Python"
             }
           },
           {
-            "size": 87628,
+            "size": 104221,
             "node": {
-              "name": "Python"
+              "name": "TypeScript"
             }
           },
           {
@@ -2999,7 +2999,7 @@
         "weight": 1,
         "edges": [
           {
-            "size": 1817240,
+            "size": 1827203,
             "node": {
               "name": "TypeScript"
             }
@@ -3034,7 +3034,7 @@
         "weight": 1,
         "edges": [
           {
-            "size": 114058,
+            "size": 114291,
             "node": {
               "name": "TypeScript"
             }
@@ -3075,15 +3075,44 @@
         "weight": 1,
         "edges": [
           {
-            "size": 229297,
+            "size": 286312,
             "node": {
               "name": "TypeScript"
             }
           },
           {
-            "size": 3495,
+            "size": 3535,
             "node": {
               "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 532053,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 278709,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 91146,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 3472,
+            "node": {
+              "name": "HTML"
             }
           }
         ]
