@@ -2,19 +2,6 @@
 
 <div align="center"><!-- tiles: hero --></div>
 
-## Fullstack Software Engineer & AI Software Developer
-
-I study Informatics at UPN “Veteran” Jawa Timur and build web applications that connect user-facing workflows, backend services, and applied AI.
-
-| Project | Engineering focus |
-| --- | --- |
-| [PasalAI](https://github.com/briandicky09/PasalAI) · [Try the demo](https://pasalai.vercel.app/demo) | Hybrid retrieval over Indonesian regulations, with answers linked to citations in the source PDF. |
-| [Jagain-AI](https://github.com/briandicky09/Jagain-AI) | Geospatial wildfire reporting with Laravel and a FastAPI triage service. Human operators verify reports and make dispatch decisions. |
-| [TEMPATIN](https://github.com/briandicky09/TEMPATIN) | Laravel housing discovery and booking, with checkout, invoices, and workflows for property owners. |
-
-Selected merged open-source work: [verify database extension behavior in php-zvec](https://github.com/crazy-goat/php-zvec/pull/349) and [cover child process termination in workerman-bundle](https://github.com/crazy-goat/workerman-bundle/pull/1252).
-
-
 <p align="center"><a href="https://github.com/{{handle}}"><img src="https://komarev.com/ghpvc/?username={{handle}}&label=PROFILE%20VIEWS&color=CDF564&labelColor=121212&style=flat-square" alt="Profile views"></a></p>
 
 <div align="center"><!-- tiles: stats --><!-- tiles: languages --><!-- tiles: time --><!-- tiles: oss --><!-- tiles: now --><!-- tiles: career --><!-- tiles: more --><!-- tiles: h-projects --><!-- tiles: projects --><!-- tiles: h-shipped --><!-- tiles: shipped --><!-- tiles: h-writing --><!-- tiles: writing --><!-- tiles: stack --><!-- tiles: h-connect --><!-- tiles: socials --></div>
